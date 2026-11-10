@@ -30,6 +30,12 @@ docker build --pull --rm -f "DockerFile" -t gonfcollector:beta "."
 ``` -->
 
 
+> [!WARNING]
+> **This project is no longer maintained.** 
+> It has been deprecated. No further updates, bug fixes, or support will be provided.
+
+
+
 # Go Netflow Collector (goNfCollector)
 This repo will help you collect **Netflow** (version 1,5,6,7,9 and IPFIX) from network devices. It stores all the required information needed for further analysis in **InfluxDB** and visualize them using **Grafna**.
 
